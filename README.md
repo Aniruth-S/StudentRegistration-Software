@@ -21,6 +21,8 @@ c. Better Service
 <img width="965" height="702" alt="image" src="https://github.com/user-attachments/assets/71a3539f-7b9e-4d5f-9ade-0ac4520b4da7" />
 
 **Activity Diagram**
+
+
 <img width="645" height="935" alt="image" src="https://github.com/user-attachments/assets/3cc9127d-5cc7-4796-90c6-893b9db1fd6c" />
 
 **Sequence Diagram**
